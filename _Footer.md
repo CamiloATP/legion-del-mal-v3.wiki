@@ -1,1 +1,0 @@
-Copywrite 2026
